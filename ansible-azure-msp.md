@@ -6,5 +6,20 @@ This project is aimed to aid as an introduction to both Azure and Ansible.  This
 
 There are many methods and tools available to achieve the goals of this project but as mentioned the goal here is to learn and test Ansible with Azure.
 
+# Ansible Azure Documentation
+The best place to start with finding out information on using Ansible with Azure is [Getting Started with Azure](http://docs.ansible.com/ansible/latest/guide_azure.html).
+
 # Azure Subscription
 You will need an Azure subscription to use this project.  If you don't currently have one then investigate the options for an [Azure Free Trial](https://azure.microsoft.com/en-gb/free/).  Note this link is for the UK so amend the country code to match your location.
+
+# Azure Service Principals
+This project is based on authenticating Ansible to Azure using Azure Service Principal Credentials.  This is mentioned in [Getting Started with Azure](http://docs.ansible.com/ansible/latest/guide_azure.html).
+
+You can find information on how to create an Azure Service Principal in either the the [Azure Portal](https://portal.azure.com) or using the [Azure CLI](https://github.com/Azure/azure-cli) in the links below:
+
+[Use portal to create an Azure Active Directory application and service principal that can access resources](https://docs.microsoft.com/en-us/azure/azure-resource-manager/resource-group-create-service-principal-portal)
+
+[Create an Azure service principal with Azure CLI 2.0](https://docs.microsoft.com/en-us/cli/azure/create-an-azure-service-principal-azure-cli?view=azure-cli-latest)
+
+
+
