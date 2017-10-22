@@ -30,9 +30,9 @@ In [Providing Credentials to Azure Modules](http://docs.ansible.com/ansible/late
 ```
 source azure_rc.sh
 ```
-*Note: Do not include this file in your GitHub repo!
-2. Storing in a file ($HOME/.azure/credentials).
-3. Passing as parameters.
+*Note:* Do not include this file in your GitHub repo!
+2. Storing in a file ($HOME/.azure/credentials).  
+3. Passing as parameters.  
 
 We will use option 2 in this project as it seems the most logical to me.  Secure access to the file with file and directory permissions.
 
