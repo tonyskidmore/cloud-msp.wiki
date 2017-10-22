@@ -39,5 +39,20 @@ source azure_rc.sh
 
 We will use option 2 in this project as it seems the most logical to me.  Secure access to the file with file and directory permissions.
 
+```
+mkdir ~/.azure
 
+chmod 0700 ~/.azure
+
+cat <<EOF > ~/.azure/credentials
+[default]
+subscription_id=xxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
+client_id=xxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
+secret=xxxxxxxxxxxxxxxxx
+tenant=xxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
+EOF
+
+chmod 0600 ~/.azure/credentials
+```
+Obviously replacing all of the xxxx patterns with the correct values.
 
