@@ -24,5 +24,17 @@ You can find information on how to create an Azure Service Principal in either t
 
 [Create an Azure service principal with Azure CLI 2.0](https://docs.microsoft.com/en-us/cli/azure/create-an-azure-service-principal-azure-cli?view=azure-cli-latest)
 
+# Supplying Azure Credentials to Ansible
+In [Providing Credentials to Azure Modules](http://docs.ansible.com/ansible/latest/guide_azure.html#providing-credentials-to-azure-modules) it describes 3 methods of providing credentials to Ansible Azure modules:
+1. Environment variables.  Included in the root of this project is an example azure_rc.sh file that can be used to load the environment variables (after the file has been modified with the correct values) by running:
+```
+source azure_rc.sh
+```
+*Note: Do not include this file in your GitHub repo!
+2. Storing in a file ($HOME/.azure/credentials).
+3. Passing as parameters.
+
+We will use option 2 in this project as it seems the most logical to me.  Secure access to the file with file and directory permissions.
+
 
 
