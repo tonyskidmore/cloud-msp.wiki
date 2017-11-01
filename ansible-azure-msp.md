@@ -56,3 +56,5 @@ chmod 0600 ~/.azure/credentials
 ```
 Obviously replacing all of the xxxx patterns with the correct values.
 
+# Examples
+Examples of various methods of automating Azure with Ansible can be found in the [examples](https://github.com/tonyskidmore/ansible-azure-msp/wiki/examples) section of this Wiki.
